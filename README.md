@@ -22,9 +22,9 @@ Adicionalmente a função **set.seed()** pode ser incluída caso deseje replicar
 # Estruturação dos Dados
 Nesta parte do código é gerado um dataframe de N linhas, chamado **individuals_data** que abrigará todas as informações referentes a cada indivíduo no sistema. Ao longo das iterações esses dados serão atualizados, conforme novos indivíduos aparecem e morrem, e esse dataframe alimentará o output da simulação que consiste nas observaçãoes feitas a cada passo de tempo.
 
-#IBM
+# IBM
 Essa parte do código consiste nas simulações do modelo em si, visualizações dessas simulações feitas no R base (funções **plot()** e **points()**) e salva o output gerado (**write.csv**) para que ele possa ser utilizado em outros códigos e não precise ser gerado mais de uma vez. 
 
-#Equações Mestras
+# Equações Mestras
 Como um adendo, essa parte do código itera as equações mestras sob os mesmos parâmetros e plota sua evolução junto ao gráfico das simulações, que permite a comparação do comportamento previsto pelas equações com as simulações computacionais.
   
