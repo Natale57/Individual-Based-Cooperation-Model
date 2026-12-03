@@ -1,5 +1,5 @@
 # Modelo de Cooperação Baseado em indivíduos
-Este repositório é um material suplementar do texto "Uma abordagem geométrica da estabilidade local em dinâmicas discretas com aplicação em um modelo de cooperação", aqui está o código referente às simulações computacionais do modelo apresentado, utilizado para gerar a figura 7, na qual estas simulações são justapostas às equações mestras. Esse código está dividido nas seguintes partes:
+Este repositório é um material suplementar do texto [Uma abordagem geométrica da estabilidade local em dinâmicas discretas com aplicação em um modelo de cooperação](https://doi.org/10.1590/1806-9126-RBEF-2025-0449), aqui está o código referente às simulações computacionais do modelo apresentado, utilizado para gerar a figura 7, na qual estas simulações são justapostas às equações mestras. Esse código está dividido nas seguintes partes:
 * Parâmetros
 * Estruturação dos dados
 * IBM
